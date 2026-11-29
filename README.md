@@ -1,4 +1,4 @@
-<!-- SetlistCreator v0.4.60 · Build 69 · 2026-11-29 -->
+<!-- SetlistCreator v0.4.61 · Build 70 · 2026-11-29 -->
 # SetlistCreator
 
 Song- und Setlistbibliothek für Musiker als Web-App (Phase Alpha).

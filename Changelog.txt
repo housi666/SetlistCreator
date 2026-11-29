@@ -1,9 +1,15 @@
-SetlistCreator · v0.4.60 · Build 69 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.61 · Build 70 · 2026-11-29 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.61 · Build 70 · 29.11.2026 23:20
+- Tipps: neuer Bereich „PDF-Designer“ mit Öffnen, Spalten, Schrift, Event, Grafik, Zoom und Speichern
+- Tipps: neu Sortieren, Neue Setlist aus Songs (Android), Direkt in eine Setlist (Android), Songs hinzufügen, Zeitkontrolle, Changelog
+- Fix: Tipp „Startzeit“ (Zeitauswahl statt leeres Feld) und „PDF speichern“ (Download als Datei oder Drucken) an die App angepasst
+- Tipp „Weitere Angaben“ nennt jetzt auch das Album, „Reihenfolge“ nennt „Entfernen“ und den Papierkorb auf dem Handy
 
 v0.4.60 · Build 69 · 29.11.2026 21:19
 - Bunt: der Farbverlauf des Logos (Bernstein, Grün, Türkis, Blau, Violett, Pink) ersetzt den Bernstein-Akzent: Linie unter der Kopfzeile (jetzt auch im Hellmodus), Überschriften, Fokusrahmen der Eingabefelder, gewählte Setlist, gewählte Umschalter und Klick-Rückmeldung als Ring

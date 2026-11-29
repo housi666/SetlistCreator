@@ -1,4 +1,4 @@
-SetlistCreator · v0.4.60 · Build 69 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.61 · Build 70 · 2026-11-29 · Phase Alpha
 
 Legende: [x] erledigt, [ ] offen
 
@@ -118,6 +118,7 @@ Gross
 17.11.2026 – Pre-Alpha v0.2.0: Songbibliothek und Setlistbibliothek umgesetzt
 
 Klein
+29.11.2026 – v0.4.61 Build 70: Tipps aktualisiert, neuer Bereich PDF-Designer
 29.11.2026 – v0.4.60 Build 69: Bunt: Logo-Farbverlauf als Akzent (F14)
 29.11.2026 – v0.4.59 Build 68: Schriftzug und App-Icon in Hypik (P58), Quellenhinweis in den Rechtstexten (P59)
 29.11.2026 – v0.4.58 Build 67: Fläche im Hellmodus #fafafb (E13), Entscheide zu P20 festgehalten (F12, F13)
