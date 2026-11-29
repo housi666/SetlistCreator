@@ -1,30 +1,56 @@
-SetlistCreator · v0.4.45 · Build 54 · 21.11.2026 · Phase Alpha
+SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
 
-Stand: 17.11.2026 (v0.2.0) · Umgesetzt: [x] · Geplant: [ ]
+Stand: 29.11.2026 (v0.4.59) · Umgesetzt: [x] · Geplant: [ ]
 
 SONGBIBLIOTHEK
-[x] Song anlegen (Titel, Interpret, Tonart, Tempo, Dauer mm:ss, Notizen)
-[x] Song bearbeiten
+[x] Song anlegen (Titel, Interpret, Album, Tonart, BPM, Dauer mm:ss, Tempowechsel, Notizen)
+[x] Song bearbeiten (öffnet sich an der angeklickten Stelle)
 [x] Song löschen (entfernt ihn auch aus allen Setlisten)
-[ ] Songs suchen und filtern
+[x] Songs suchen (Android)
+[x] Songbibliothek sortieren (Name, Album, Setlist)
+[x] Erstellt- und Änderungsdatum
+[ ] Reaper-.rpp-Import für Songs (Zukunft)
 
 SETLISTBIBLIOTHEK
 [x] Setlist anlegen (Name, Datum)
-[x] Songs einer Setlist zuordnen
+[x] Setlisten suchen (Android)
+[x] Songs einer Setlist zuordnen, auch per Auswahl aus der Songbibliothek
+[x] Neuen Song direkt für eine Setlist erstellen
 [x] Reihenfolge ändern (↑ ↓)
 [x] Songs aus Setlist entfernen
 [x] Setlist löschen
-[x] Gesamtdauer anzeigen
 [x] Setlist duplizieren
+[x] Startzeit (Std/Min/Sek), Start- und Endzeit je Song, Gesamtdauer
+[x] Roter Hinweis bei Zeitüberschreitung
+
+EXPORT UND PDF-DESIGNER
 [x] Setlist exportieren: TXT, CSV, PDF
+[x] PDF-Vorschau, passt sich der Fenstergrösse an
+[x] Spalten ein- und ausblenden, per Greifer verschieben
+[x] Schrift, Schriftgrösse, Hoch- und Querformat
+[x] Event-Angaben (Eventname, Location, Ort, Datum), einzeln abschaltbar
+[x] Grafik einfügen (SVG, PNG, JPG): verschieben, Grösse, Drehen in 30°-Schritten, Farbwechsel bei SVG
+[x] Zoom für Vorschau oder Grafik
+[ ] Vorlagen erstellen, speichern, verwalten und exportieren (Zukunft)
 
 KONTO
 [x] Login mit E-Mail und Passwort (getrennt von StageMate)
 [x] Eigene Bibliothek je Login
 [gestrichen] Setlisten teilen (F5)
+[ ] Zusammenlegung mit dem StageMate-Account (Zukunft)
 
 OBERFLÄCHE
 [x] Hell- und Dunkelmodus (folgt dem Systemmodus)
-[x] Mobile Ansicht (einspaltig bei schmaler Breite)
-[ ] Schrift Inter einbinden (aktuell Systemschrift als Ersatz)
-[ ] Akzentfarbe wie StageMate (#e8a33d), gemeinsames Design laut Regelwerk
+[x] Android-Ansicht mit eigenen Seiten, Zurück und klappbaren Bereichen
+[x] Desktop zweispaltig auf voller Breite bei jedem Zoom
+[x] Schrift Inter, Akzentfarbe und Design wie StageMate
+[x] Glänzende Knöpfe mit festen Knopffarben
+[x] Schriftzug und App-Icon in der Logo-Schrift Hypik
+[x] Installierbar als App (Manifest, Icons)
+[x] Knopf „Aktualisieren“ (neueste Version ohne Zwischenspeicher)
+[ ] Englische Oberfläche (Zukunft)
+
+INFO
+[x] Tipps, Support, Changelog in der App
+[x] Rechtstexte (Nutzungsbedingungen, Datenschutz, Schriften)
+[x] Hinweis, dass das Tool mit Claude (KI) erstellt wurde
