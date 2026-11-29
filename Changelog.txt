@@ -1,9 +1,37 @@
-SetlistCreator · v0.4.55 · Build 64 · 2026-11-27 · Phase Alpha
+SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.59 · Build 68 · 29.11.2026 17:00
+- Schriftzug „SetlistCreator“ in der Logo-Schrift Hypik statt Over There (Regelwerk P58), Vorlage Desktop\Claude\Icons\SetlistCreator.svg, im Projekt als „Logo SetlistCreator.svg“; Farbverlauf wie bisher
+- App-Icon „SC“ in Hypik (icon.svg, icon-32/180/192/512.png)
+- Rechtstexte: Abschnitt „13. Schriften“ mit Quellenhinweis Hypik (Regelwerk P59) und Inter; Fassung vom 29.11.2026
+- Fix: Tipp „Reihenfolge“ nennt den Papierkorb statt „Entfernen“
+- Intern: Versionskopf auch in icon.svg
+
+v0.4.58 · Build 67 · 29.11.2026 01:31
+- Hellmodus: Flächenfarbe #fafafb statt #ffffff (Regelwerk E13, gleich wie StageMate); PDF-Blatt bleibt weiss
+- Intern: Entscheide zu P20 in der RoadMap festgehalten (Glanz-Code bleibt in index.html, keine wählbare Glanzfarbe)
+
+v0.4.57 · Build 66 · 29.11.2026 01:27
+- Regelwerk P9: Versionskopf in der ersten Zeile von index.html (Kommentar vor DOCTYPE) und firestore.rules; manifest.webmanifest ohne Kopf (JSON erlaubt keine Kommentare), ebenso Icons und Schriften
+- Regelwerk P12: Anmeldebildschirm mit Hinweis „Dieses Tool wurde mit Claude (KI) erstellt“
+- Fix: Schweizer Rechtschreibung (Fusszeile ohne Eszett) im Changelog und im Changelog der App
+
+v0.4.56 · Build 65 · 29.11.2026 00:34
+- Fix: Knöpfe blitzen nach einem Klick nicht mehr kurz flach auf (Glanz wird vor dem Zeichnen gesetzt, ohne Übergang)
+- Fix: Sortierauswahl der Songbibliothek bündig mit den Karten (vorher 8 px nach rechts versetzt)
+- Android: Setlist-Einträge kompakt: Nummer, Titel mit Zeit darunter, Knöpfe ↑ ↓ und Papierkorb in derselben Zeile; „auto“ steht beim Aufklappen neben der Startzeit
+- Android: Beschriftungen vereinheitlicht (Neuer Song, Zur Setlistbibliothek, Zur Songbibliothek, Überschrift „Songs“), gleicher Abstand unter dem Seitenkopf
+- Dunkelmodus: Kopfzeile mit feiner Trennlinie zum Inhalt
+- Hellmodus: Glasknöpfe eine Spur heller, Schatten weicher (Stil nach P20/P28 unverändert)
+- Knopffarben: Zoom − und + beide Petrol
+- PDF-Designer: Datumsauswahl zeigt Tag, Monatsname und Jahr vollständig
+- PDF-Designer: Datei-Auswahl (Schrift, Grafik) im Stil der App statt Browser-Standard
+- Fix PDF: Spalten wieder nach Inhalt gewichtet (vorher wurden alle gleich breit), Wörter brechen nicht mehr mitten im Wort um; Gewichte für Start, Ende, Tonart, BPM und Dauer leicht erhöht
 
 v0.4.55 · Build 64 · 27.11.2026 23:50
 - Android: Beim Anmelden Startbildschirm mit allen Bereichen zugeklappt (vorher blieb die letzte Seite, offene Setlist-Details, Suche und PDF-Bereiche erhalten); Desktop unverändert
@@ -43,7 +71,7 @@ v0.4.47 · Build 56 · 26.11.2026 22:15
 - Archiv: Jede Version als Archiv\SetlistCreator_vX.Y.Z.html im Projektordner
 
 v0.4.46 · Build 55 · 26.11.2026 21:58
-- Fußzeile: „Made by Housi · Coded with Claude“
+- Fusszeile: „Made by Housi · Coded with Claude“
 - Knöpfe einheitlich mit 10 px Radius (vorher Pillenform)
 - Dateikopf mit ISO-Datum (JJJJ-MM-TT)
 - RoadMap übernimmt den Inhalt von Funktionen.txt

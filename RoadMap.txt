@@ -1,4 +1,4 @@
-SetlistCreator · v0.4.55 · Build 64 · 2026-11-27 · Phase Alpha
+SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
 
 Legende: [x] erledigt, [ ] offen
 
@@ -80,6 +80,7 @@ OBERFLÄCHE
 [x] Mobile Ansicht (einspaltig bei schmaler Breite)
 [x] Schrift Inter eingebunden (v0.4.47)
 [x] Akzentfarbe wie StageMate (#e8a33d), gemeinsames Design laut Regelwerk
+[x] Schriftzug und App-Icon in der Logo-Schrift Hypik (v0.4.59)
 
 
 OFFEN
@@ -91,10 +92,12 @@ F4  Export (entschieden 18.11.2026): Text, CSV, PDF (Alpha).
 F5  Teilen: gestrichen (entschieden 19.11.2026). Setlisten werden nicht zwischen Logins geteilt.
 F6  Ordnername: auf Wunsch „SetlistCreator“ ohne „Housi-“-Präfix. Abweichung vom Regelwerk, begründet mit Wunsch von Housi.
 F7  Akzentfarbe: übernommen von StageMate (#e8a33d). Regelwerk angepasst: StageMate und SetlistCreator teilen ein Design. Erledigt.
-F8  Darstellung Android: fertigstellen (Ansicht auf dem Handy, Samsung XCover7). Offen.
-F9  Darstellung Desktop: fertigstellen (Layout, Zoom, PDF-Designer). Offen.
-F10 Android Dunkelmodus: nach Abschluss der Korrekturen Ansicht im Dunkelmodus prüfen und fertigstellen. Offen.
-F11 Android Hellmodus: helle Ansicht überarbeiten. Offen.
+F8  Darstellung Android: fertigstellen (Ansicht auf dem Handy, Samsung XCover7). v0.4.56: Setlist-Einträge kompakt, Beschriftungen und Abstände vereinheitlicht, Flackern behoben. Prüfung auf dem XCover7 durch Housi offen.
+F9  Darstellung Desktop: fertigstellen (Layout, Zoom, PDF-Designer). v0.4.56: Sortierauswahl, Datumsauswahl, Datei-Auswahl, PDF-Spaltenbreiten und Umbruch korrigiert. Prüfung durch Housi offen.
+F10 Android Dunkelmodus: nach Abschluss der Korrekturen Ansicht im Dunkelmodus prüfen und fertigstellen. v0.4.56: Kopfzeile mit Trennlinie. Prüfung durch Housi offen.
+F11 Android Hellmodus: helle Ansicht überarbeiten. v0.4.56: Glasknöpfe heller, Schatten weicher. Prüfung durch Housi offen.
+F12 Regelwerk P20 (Abweichung, entschieden 29.11.2026): Der Glanz-Code bleibt in index.html statt in js/shine.js. Grund: Die App ist eine einzige Datei, „Aktualisieren“ lädt sie ohne Zwischenspeicher, und das Archiv (E15) bleibt eine Datei je Version. Keine wählbare Glanzfarbe (Entscheid Housi). Erledigt.
+F13 Regelwerk E13 (entschieden 29.11.2026): Fläche im Hellmodus #fafafb, gleich wie StageMate. In SetlistCreator umgesetzt (v0.4.58); StageMate prüft Housi im eigenen Chat. Erledigt.
 
 
 ZUKUNFT
@@ -113,6 +116,10 @@ Gross
 17.11.2026 – Pre-Alpha v0.2.0: Songbibliothek und Setlistbibliothek umgesetzt
 
 Klein
+29.11.2026 – v0.4.59 Build 68: Schriftzug und App-Icon in Hypik (P58), Quellenhinweis in den Rechtstexten (P59)
+29.11.2026 – v0.4.58 Build 67: Fläche im Hellmodus #fafafb (E13), Entscheide zu P20 festgehalten (F12, F13)
+29.11.2026 – v0.4.57 Build 66: Regelwerk-Prüfung: Versionskopf (P9), KI-Hinweis beim Anmelden (P12), Eszett korrigiert
+29.11.2026 – v0.4.56 Build 65: Darstellung Android und Desktop (F8–F11): Flackern, Setlist-Einträge, Beschriftungen, PDF-Designer, PDF-Spalten
 17.11.2026 – Projektgerüst angelegt (Ordner, RoadMap, Funktionen, Changelog)
 19.11.2026 – v0.4.4 Build 13: App-Icon im StageMate-Stil (M durch C), Manifest und Icon-Links
 19.11.2026 – v0.4.3 Build 12: Song bearbeiten und Setlist öffnen sich an der angeklickten Stelle
