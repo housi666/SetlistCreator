@@ -1,4 +1,4 @@
-SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.60 · Build 69 · 2026-11-29 · Phase Alpha
 
 Legende: [x] erledigt, [ ] offen
 
@@ -79,8 +79,9 @@ OBERFLÄCHE
 [x] Hell- und Dunkelmodus (folgt dem Systemmodus)
 [x] Mobile Ansicht (einspaltig bei schmaler Breite)
 [x] Schrift Inter eingebunden (v0.4.47)
-[x] Akzentfarbe wie StageMate (#e8a33d), gemeinsames Design laut Regelwerk
+[x] Design wie StageMate, Akzent als Logo-Farbverlauf statt Bernstein (F14)
 [x] Schriftzug und App-Icon in der Logo-Schrift Hypik (v0.4.59)
+[x] Bunt: Logo-Farbverlauf als Akzent (v0.4.60)
 
 
 OFFEN
@@ -98,6 +99,7 @@ F10 Android Dunkelmodus: nach Abschluss der Korrekturen Ansicht im Dunkelmodus p
 F11 Android Hellmodus: helle Ansicht überarbeiten. v0.4.56: Glasknöpfe heller, Schatten weicher. Prüfung durch Housi offen.
 F12 Regelwerk P20 (Abweichung, entschieden 29.11.2026): Der Glanz-Code bleibt in index.html statt in js/shine.js. Grund: Die App ist eine einzige Datei, „Aktualisieren“ lädt sie ohne Zwischenspeicher, und das Archiv (E15) bleibt eine Datei je Version. Keine wählbare Glanzfarbe (Entscheid Housi). Erledigt.
 F13 Regelwerk E13 (entschieden 29.11.2026): Fläche im Hellmodus #fafafb, gleich wie StageMate. In SetlistCreator umgesetzt (v0.4.58); StageMate prüft Housi im eigenen Chat. Erledigt.
+F14 Regelwerk P13 (Abweichung, entschieden 29.11.2026): SetlistCreator wird bunt. Der Farbverlauf des Logos ersetzt den Bernstein-Akzent bei Linien, Überschriften, Rahmen und Klick-Rückmeldung (Wunsch von Housi, Variante „Verlauf als Akzent“). Flächen, Schrift, Grundformen und Knopffarben (P28) bleiben wie bei StageMate. Umgesetzt in v0.4.60. Erledigt.
 
 
 ZUKUNFT
@@ -116,6 +118,7 @@ Gross
 17.11.2026 – Pre-Alpha v0.2.0: Songbibliothek und Setlistbibliothek umgesetzt
 
 Klein
+29.11.2026 – v0.4.60 Build 69: Bunt: Logo-Farbverlauf als Akzent (F14)
 29.11.2026 – v0.4.59 Build 68: Schriftzug und App-Icon in Hypik (P58), Quellenhinweis in den Rechtstexten (P59)
 29.11.2026 – v0.4.58 Build 67: Fläche im Hellmodus #fafafb (E13), Entscheide zu P20 festgehalten (F12, F13)
 29.11.2026 – v0.4.57 Build 66: Regelwerk-Prüfung: Versionskopf (P9), KI-Hinweis beim Anmelden (P12), Eszett korrigiert

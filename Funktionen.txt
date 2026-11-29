@@ -1,6 +1,6 @@
-SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.60 · Build 69 · 2026-11-29 · Phase Alpha
 
-Stand: 29.11.2026 (v0.4.59) · Umgesetzt: [x] · Geplant: [ ]
+Stand: 29.11.2026 (v0.4.60) · Umgesetzt: [x] · Geplant: [ ]
 
 SONGBIBLIOTHEK
 [x] Song anlegen (Titel, Interpret, Album, Tonart, BPM, Dauer mm:ss, Tempowechsel, Notizen)
@@ -43,7 +43,8 @@ OBERFLÄCHE
 [x] Hell- und Dunkelmodus (folgt dem Systemmodus)
 [x] Android-Ansicht mit eigenen Seiten, Zurück und klappbaren Bereichen
 [x] Desktop zweispaltig auf voller Breite bei jedem Zoom
-[x] Schrift Inter, Akzentfarbe und Design wie StageMate
+[x] Schrift Inter und Design wie StageMate
+[x] Bunt: Farbverlauf des Logos als Akzent (Linien, Überschriften, Rahmen)
 [x] Glänzende Knöpfe mit festen Knopffarben
 [x] Schriftzug und App-Icon in der Logo-Schrift Hypik
 [x] Installierbar als App (Manifest, Icons)

@@ -1,9 +1,16 @@
-SetlistCreator · v0.4.59 · Build 68 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.60 · Build 69 · 2026-11-29 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.60 · Build 69 · 29.11.2026 21:19
+- Bunt: der Farbverlauf des Logos (Bernstein, Grün, Türkis, Blau, Violett, Pink) ersetzt den Bernstein-Akzent: Linie unter der Kopfzeile (jetzt auch im Hellmodus), Überschriften, Fokusrahmen der Eingabefelder, gewählte Setlist, gewählte Umschalter und Klick-Rückmeldung als Ring
+- Phasen-Abzeichen „Alpha“ im Farbverlauf
+- Hellmodus: Überschriften mit etwas dunkleren Verlaufsfarben für bessere Lesbarkeit
+- Knopffarben nach Aufgabe (P28) bleiben unverändert
+- Intern: Abweichung von P13 (gemeinsames Design mit StageMate) in der RoadMap als F14 festgehalten
 
 v0.4.59 · Build 68 · 29.11.2026 17:00
 - Schriftzug „SetlistCreator“ in der Logo-Schrift Hypik statt Over There (Regelwerk P58), Vorlage Desktop\Claude\Icons\SetlistCreator.svg, im Projekt als „Logo SetlistCreator.svg“; Farbverlauf wie bisher
