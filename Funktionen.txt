@@ -1,6 +1,6 @@
-SetlistCreator · v0.4.61 · Build 70 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.62 · Build 71 · 2026-11-29 · Phase Alpha
 
-Stand: 29.11.2026 (v0.4.61) · Umgesetzt: [x] · Geplant: [ ]
+Stand: 29.11.2026 (v0.4.62) · Umgesetzt: [x] · Geplant: [ ]
 
 SONGBIBLIOTHEK
 [x] Song anlegen (Titel, Interpret, Album, Tonart, BPM, Dauer mm:ss, Tempowechsel, Notizen)
@@ -48,6 +48,7 @@ OBERFLÄCHE
 [x] Glänzende Knöpfe mit festen Knopffarben
 [x] Schriftzug und App-Icon in der Logo-Schrift Hypik
 [x] Installierbar als App (Manifest, Icons)
+[x] Vor- und Zurück-Tasten der Maus, Browser-Pfeile und Zurück-Geste auf Android
 [x] Knopf „Aktualisieren“ (neueste Version ohne Zwischenspeicher)
 [ ] Englische Oberfläche (Zukunft)
 

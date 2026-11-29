@@ -1,9 +1,15 @@
-SetlistCreator · v0.4.61 · Build 70 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.62 · Build 71 · 2026-11-29 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.62 · Build 71 · 29.11.2026 23:34
+- Vor- und Zurück-Tasten der Maus funktionieren (ebenso die Pfeile des Browsers und die Zurück-Geste auf Android): jede Seite, der PDF-Designer, das Spalten-Fenster und offene Fenster (Tipps, Support, Rechtstexte, Changelog) haben einen eigenen Eintrag im Browser-Verlauf
+- Fix: Zurück verliess bisher die ganze App
+- Zurück-Knöpfe, × und Esc in der App gehen im Verlauf zurück, so bleibt Vor danach nutzbar
+- Neuer Tipp „Vor und Zurück“ (Allgemein)
 
 v0.4.61 · Build 70 · 29.11.2026 23:20
 - Tipps: neuer Bereich „PDF-Designer“ mit Öffnen, Spalten, Schrift, Event, Grafik, Zoom und Speichern
