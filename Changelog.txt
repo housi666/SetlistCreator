@@ -1,9 +1,15 @@
-SetlistCreator · v0.4.62 · Build 71 · 2026-11-29 · Phase Alpha
+SetlistCreator · v0.4.63 · Build 72 · 2026-12-05 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.63 · Build 72 · 05.12.2026 23:56
+- Neu: Mehrere Songs oder Setlisten auf einmal löschen. „Mehrere löschen“ über der Liste startet die Auswahl mit Häkchen; „Alle“/„Keine“ wählt alle sichtbaren Einträge (auf Android nach der Suche gefiltert), „Löschen (n)“ fragt nach und löscht
+- Gelöschte Songs werden auch aus allen Setlisten entfernt; beim Löschen von Setlisten bleiben die Songs erhalten
+- Zurück-Taste (Maus, Browser, Android) und Seitenwechsel beenden die Auswahl
+- Tipps: „Mehrere löschen“ in Songbibliothek und Setlistbibliothek
 
 v0.4.62 · Build 71 · 29.11.2026 23:34
 - Vor- und Zurück-Tasten der Maus funktionieren (ebenso die Pfeile des Browsers und die Zurück-Geste auf Android): jede Seite, der PDF-Designer, das Spalten-Fenster und offene Fenster (Tipps, Support, Rechtstexte, Changelog) haben einen eigenen Eintrag im Browser-Verlauf
