@@ -1,4 +1,4 @@
-// SetlistCreator v0.4.64 · Build 73 · 2026-12-06
+// SetlistCreator v0.4.65 · Build 74 · 2026-12-06
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {

@@ -1,4 +1,4 @@
-SetlistCreator · v0.4.64 · Build 73 · 2026-12-06 · Phase Alpha
+SetlistCreator · v0.4.65 · Build 74 · 2026-12-06 · Phase Alpha
 
 Legende: [x] erledigt, [ ] offen
 
@@ -119,6 +119,7 @@ Gross
 17.11.2026 – Pre-Alpha v0.2.0: Songbibliothek und Setlistbibliothek umgesetzt
 
 Klein
+06.12.2026 – v0.4.65 Build 74: Android: Papierkorb in der Setlist durch „Aus Setlist entfernen“ ersetzt
 06.12.2026 – v0.4.64 Build 73: Papierkorb an Song-Karten entfernt, Knopf „Löschen“ über der Liste
 05.12.2026 – v0.4.63 Build 72: Mehrere Songs oder Setlisten auf einmal löschen
 29.11.2026 – v0.4.62 Build 71: Vor- und Zurück-Tasten der Maus und Zurück-Geste (Browser-Verlauf)

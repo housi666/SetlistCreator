@@ -1,6 +1,6 @@
-SetlistCreator · v0.4.64 · Build 73 · 2026-12-06 · Phase Alpha
+SetlistCreator · v0.4.65 · Build 74 · 2026-12-06 · Phase Alpha
 
-Stand: 06.12.2026 (v0.4.64) · Umgesetzt: [x] · Geplant: [ ]
+Stand: 06.12.2026 (v0.4.65) · Umgesetzt: [x] · Geplant: [ ]
 
 SONGBIBLIOTHEK
 [x] Song anlegen (Titel, Interpret, Album, Tonart, BPM, Dauer mm:ss, Tempowechsel, Notizen)

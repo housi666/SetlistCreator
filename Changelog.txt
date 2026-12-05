@@ -1,9 +1,14 @@
-SetlistCreator · v0.4.64 · Build 73 · 2026-12-06 · Phase Alpha
+SetlistCreator · v0.4.65 · Build 74 · 2026-12-06 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.65 · Build 74 · 06.12.2026 00:17
+- Android: Papierkorb neben ↑ ↓ in der Setlist entfernt; ein Song wird über den Knopf „Aus Setlist entfernen“ im aufgeklappten Song aus der Setlist genommen
+- Tipp „Reihenfolge“ angepasst
+- Intern: Papierkorb-Symbol (ICON_TRASH) aus dem Code entfernt, es wird nirgends mehr verwendet
 
 v0.4.64 · Build 73 · 06.12.2026 00:01
 - Papierkorb an den Song-Karten entfernt (Desktop und Android); gelöscht wird nur noch über den Knopf über der Liste
