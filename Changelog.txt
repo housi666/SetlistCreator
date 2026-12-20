@@ -1,9 +1,15 @@
-SetlistCreator · v0.4.65 · Build 74 · 2026-12-06 · Phase Alpha
+SetlistCreator · v0.4.66 · Build 75 · 2026-12-20 · Phase Alpha
 
 Changelog · SetlistCreator
 Neueste Version zuerst. Zeiten = Schweizer Zeit
 
 ** ALPHA **
+
+v0.4.66 · Build 75 · 20.12.2026 22:18
+- Intern: Code aufgeräumt, keine sichtbare Änderung
+- Entfernt: Funktion closeModal (nie aufgerufen), Variable wsum im PDF (nicht mehr gebraucht), Klick-Handler für die alten Spalten-Knöpfe ↑ ↓ im PDF-Designer (ersetzt durch den Greifer)
+- Entfernt: CSS-Regeln, die vom Farbverlauf (v0.4.60) vollständig überdeckt waren (Kopfzeilen-Linie, Fokusrahmen, Umschalter-Ring, Klickfarbe, doppeltes Phasen-Abzeichen) und die ungenutzte Klasse .pdf-modal
+- Firebase-Module, html2pdf, Schriften und Glanz-Skript werden alle gebraucht und bleiben
 
 v0.4.65 · Build 74 · 06.12.2026 00:17
 - Android: Papierkorb neben ↑ ↓ in der Setlist entfernt; ein Song wird über den Knopf „Aus Setlist entfernen“ im aufgeklappten Song aus der Setlist genommen
